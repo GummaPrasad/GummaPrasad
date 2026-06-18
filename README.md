@@ -1,5 +1,6 @@
 ## Hi there 👋
-<img width="1983" height="793" alt="Github-Profile" src="https://github.com/user-attachments/assets/447ba47a-59de-415f-bdeb-d9d7c4831d6f" />
+<img width="1983" height="793" alt="ChatGPT Image Jun 18, 2026, 08_23_45 AM" src="https://github.com/user-attachments/assets/7ad21c7a-ff15-4c4f-b310-c33dbe778355" />
+
 
 # 💫 About Me:
 Cloud Architect & DevOps Engineer @ Idexcel, Bangalore<br>💡 Passionate about building scalable, secure, and automated cloud infrastructure on AWS<br><br>Tech Stack<br>☁️ Cloud: AWS (EC2, RDS, Lambda, S3, CloudFront, API Gateway, ElastiCache)<br>⚙️ DevOps: Jenkins, CI/CD, GitHub Actions<br>🐳 Containers: Docker, ECS<br>📜 IaC: Terraform, CloudFormation<br>🖥️ OS & Web: Linux, Nginx, Apache<br>🗄️ Databases: MySQL, Redis, MongoDB<br>What I Do<br>🔹 Design and manage production-grade AWS infrastructure<br>🔹 Implement CI/CD pipelines for microservices<br>🔹 Automate deployments using Lambda & scripts<br>🔹 Manage high availability systems (Redis, RDS, ASG)<br>🔹 Optimize cost, performance, and security<br><br>
